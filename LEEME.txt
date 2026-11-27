@@ -1,0 +1,17 @@
+Misión Matemática
+Edición del espacio
+
+Cómo jugar
+1. Abre index.html con Chrome, Edge, Firefox o Safari.
+2. Escribe el nombre del piloto y pulsa ¡Encender motores!
+3. Elige un mundo: suma, resta, multiplicación o división.
+4. Toca el número correcto antes de que se acabe el tiempo.
+5. Junta cristales, compra naves y prueba el Cinturón Relámpago.
+
+El progreso se guarda solo en este navegador.
+No hace falta internet para jugar, salvo la primera vez si quieres la letra redondeada.
+
+Archivos
+- index.html  la página
+- estilos.css el diseño
+- juego.js    las reglas y el vuelo
